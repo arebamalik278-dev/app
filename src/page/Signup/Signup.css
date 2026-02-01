@@ -1,0 +1,21 @@
+
+.terms-checkbox {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.terms-checkbox .auth-link {
+  color: #feda6a;
+  text-decoration: underline;
+}
+
+.facebook-btn {
+  background-color: #1877F2;
+  border-color: #1877F2;
+  color: white;
+}
+
+.facebook-btn:hover {
+  background-color: #166fe5;
+  border-color: #166fe5;
+}

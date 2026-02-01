@@ -1,0 +1,59 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+.star {
+  width: 1rem;
+  height: 1rem;
+  color: #feda6a;
+  stroke-width: 1.5;
+}
+
+.star-full {
+  fill: #feda6a;
+}
+
+.star-empty {
+  fill: none;
+  color: #d4d4dc;
+}
+
+.star-half-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+}
+
+.star-half {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  overflow: hidden;
+}
+
+.star-empty-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  fill: none;
+  color: #d4d4dc;
+  width: 1rem;
+  height: 1rem;
+}
+
+.rating-value {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #393f4d;
+  margin-left: 0.125rem;
+}
